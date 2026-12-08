@@ -26,6 +26,6 @@ Senior Advisor
 <a href="/contact" class="button button--small">Contact Tim</a>
 
 ### [Michelle Best &rarr;](/michelle-best)
-Principal
+Principal, Nonprofit & Education
 
-<a href="/contact" class="button button--small">Contact Michelle</a>
+<a href="/calendar/michelle/" class="button button--small">Book time with Michelle</a>
